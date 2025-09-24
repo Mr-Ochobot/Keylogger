@@ -1,5 +1,4 @@
-USB Keylogger & Screenshot Capture Tool
-<p align="center"> <img src="https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"> <img src="https://img.shields.io/badge/License-GPL--3.0-3DA639?style=for-the-badge&logo=gnu&logoColor=white" alt="GPL-3.0"> </p>
+USB Keylogger & Screenshot Capture Tool <p align="center"> <img src="https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"> <img src="https://img.shields.io/badge/License-GPL--3.0-3DA639?style=for-the-badge&logo=gnu&logoColor=white" alt="GPL-3.0"> </p>
 Overview
 
 Advanced monitoring tool that combines keystroke logging and automated screenshot capture capabilities in a single standalone executable. Designed for security research and educational purposes.
